@@ -1,0 +1,40 @@
+name: flutter_application_1
+description: News Reader App
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  
+  # State Management
+  provider: ^6.1.1
+  
+  # HTTP Client
+  http: ^1.1.2
+  
+  # Local Storage
+  shared_preferences: ^2.2.2
+  
+  # Image Caching
+  cached_network_image: ^3.3.1
+  
+  # Date Formatting
+  intl: ^0.18.1
+  
+  # URL Launcher (để mở link gốc)
+  url_launcher: ^6.2.2
+
+  cupertino_icons: ^1.0.2
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^2.0.0
+
+flutter:
+  uses-material-design: true
+  
